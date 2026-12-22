@@ -18,6 +18,7 @@
 |  |
 | ------- |
 | [0475-heaters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/0475-heaters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -38,4 +39,17 @@
 |  |
 | ------- |
 | [0468-validate-ip-address](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/0468-validate-ip-address) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
