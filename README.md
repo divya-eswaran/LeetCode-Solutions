@@ -6,6 +6,7 @@
 | ------- |
 | [0475-heaters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/0475-heaters) |
 | [1992-find-all-groups-of-farmland](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [3842-toggle-light-bulbs](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -19,6 +20,7 @@
 | ------- |
 | [0475-heaters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/0475-heaters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -44,6 +46,7 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -60,4 +63,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
