@@ -42,6 +42,7 @@
 | ------- |
 | [0468-validate-ip-address](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/0468-validate-ip-address) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -59,6 +60,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -67,4 +69,5 @@
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
