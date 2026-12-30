@@ -6,6 +6,7 @@
 | ------- |
 | [0475-heaters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/0475-heaters) |
 | [1992-find-all-groups-of-farmland](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
@@ -41,11 +42,13 @@
 |  |
 | ------- |
 | [0468-validate-ip-address](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/0468-validate-ip-address) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
@@ -55,6 +58,7 @@
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/divya-eswaran/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
